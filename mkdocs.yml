@@ -1,0 +1,62 @@
+site_name: RUSw Techs
+site_url: http://127.0.0.1:8001/
+nav:
+  - Home: index.md
+  - Products:
+    - RUFramework: RUFramework.md
+    - Gusteau: Gusteau.md
+    - Home Resource Planner: HomeResourcePlanner.md
+  - About: about.md
+theme:
+  name: material
+  palette:
+    primary: deep purple
+    accent: deep purple
+  logo: img/RUSw_Logo_White.png
+  favicon: img/RUSw_Favicon.png
+  font:
+    text: Roboto
+markdown_extensions:
+  - admonition
+  - codehilite
+  - footnotes
+  - meta
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.inlinehilite
+  - pymdownx.magiclink
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed
+  - pymdownx.tilde
+extra:
+  consent:
+    title: Cookie consent
+    description: >-
+      We use cookies to recognize your repeated visits and preferences, as well
+      as to measure the effectiveness of our documentation and whether users
+      find what they're searching for. With your consent, you're helping us to
+      make our documentation better.
+    actions:
+      - accept
+      - reject
+      - manage
+  social:
+    - icon: fontawesome/brands/github-alt
+      link: https://github.com/RUSw-BR
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/RUSw-BR
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/RUSw-BR
